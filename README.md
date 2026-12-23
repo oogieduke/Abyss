@@ -2,6 +2,10 @@
 
 Aquarium 3D temps réel créé avec React, Three.js et des shaders GLSL procéduraux. Aucun modèle, texture ou service externe n’est requis.
 
+## Démo en ligne
+
+[**Ouvrir l’aquarium Abyss**](https://oogieduke.github.io/Abyss/)
+
 ## Lancer le projet
 
 ```bash

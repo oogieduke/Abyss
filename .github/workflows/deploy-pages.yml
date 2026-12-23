@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - vibe/abyss-aquarium-1448c3
   workflow_dispatch:
 
 permissions:
